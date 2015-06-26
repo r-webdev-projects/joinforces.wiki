@@ -1,5 +1,3 @@
-# r/WebDev Developer Environment Setup
-
 This document identifies the software components that need to be installed to
 run and develop Collabor8 on an OS X machine.
 
